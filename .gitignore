@@ -1,2 +1,17 @@
-.next
-node_modules
+# Dependências
+/node_modules/
+
+# Next.js
+/.next/
+/out/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Logs
+*.log
